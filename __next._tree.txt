@@ -4,4 +4,4 @@
 :HL["/_next/static/chunks/0wyzit5g1m5qw.css","style"]
 :HL["/_next/static/chunks/2v4h60q6m7mpf.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"ItUA-eXfsMvjROH6TwIRa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ci3jr5HmyWE82oVJUrcZJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
